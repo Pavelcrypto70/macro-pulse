@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "asOf": "2026-12-30",
-  "fetchedAt": "2026-12-30T18:36:09Z",
+  "asOf": "2026-12-31",
+  "fetchedAt": "2026-12-31T18:54:10Z",
   "stamp": "WEB · r8",
   "disclaimer": "Delayed public educational snapshot. Not a trading terminal. Not financial advice.",
   "sources": [
@@ -15,11 +15,11 @@
     "metric": "EFFR",
     "value": 4.14,
     "prev": 4.14,
-    "asOf": "2026-12-28",
+    "asOf": "2026-12-29",
     "source": "FRED DFF",
-    "us10y": 5.06,
-    "us10yAsOf": "2026-12-30",
-    "us10yChgPct1d": -0.08
+    "us10y": 5.206,
+    "us10yAsOf": "2026-12-31",
+    "us10yChgPct1d": 2.97
   },
   "inflation": {
     "metric": "CPIAUCSL_YoY",
@@ -29,35 +29,35 @@
     "vsPeriod": "2025-11",
     "asOf": "2026-11-01",
     "source": "FRED CPIAUCSL",
-    "breakeven5y": 2.16,
-    "breakevenAsOf": "2026-12-29"
+    "breakeven5y": 2.15,
+    "breakevenAsOf": "2026-12-30"
   },
   "dollar": {
     "metric": "DXY_proxy",
-    "value": 106.953,
-    "chgPct1d": 0.13,
-    "asOf": "2026-12-30",
+    "value": 107.42,
+    "chgPct1d": 0.39,
+    "asOf": "2026-12-31",
     "source": "Yahoo DX-Y.NYB",
     "fx": {
-      "date": "2026-12-30",
-      "EUR": 0.94366,
-      "BRL": 5.6718,
-      "MXN": 19.9283
+      "date": "2026-12-31",
+      "EUR": 0.94473,
+      "BRL": 5.7177,
+      "MXN": 20.03
     }
   },
   "mood": {
     "metric": "VIX",
-    "value": 16.89,
-    "chgPct1d": 8.62,
-    "asOf": "2026-12-30",
+    "value": 18.64,
+    "chgPct1d": 10.82,
+    "asOf": "2026-12-31",
     "regime": "normal",
     "source": "Yahoo ^VIX"
   },
   "equities": {
     "metric": "SPX",
-    "value": 7331.0,
-    "chgPct1d": -0.84,
-    "asOf": "2026-12-30",
+    "value": 7237.5298,
+    "chgPct1d": -1.28,
+    "asOf": "2026-12-31",
     "source": "Yahoo ^GSPC"
   }
 }
